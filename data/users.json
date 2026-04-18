@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": "67796133-12a3-4a67-94fa-c5bd769b3e92",
+      "name": "nevertrusthoe",
+      "email": "gsdgsgdsgggs@gmail.com",
+      "discordId": "378290094496415748",
+      "role": "owner",
+      "passwordHash": null,
+      "createdAt": "2026-04-17T13:14:13.343Z",
+      "updatedAt": "2026-04-17T13:14:13.343Z"
+    }
+  ]
+}

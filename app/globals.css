@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --background: #eef4ee;
+  --surface: rgba(255, 255, 255, 0.84);
+  --foreground: #0f172a;
+  --stroke: rgba(15, 23, 42, 0.08);
+  --shadow-soft: 0 24px 80px rgba(15, 23, 42, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: #ffffff;
+  font-family: var(--font-body), sans-serif;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url("https://media.discordapp.net/attachments/1492329507594571787/1494461312040702002/dwassa_8k.jpg?ex=69e359ce&is=69e2084e&hm=fcca7efacbdabfe0679cbc13b55bc815d1331e23f57b72d6881bf81631446711&=&format=webp&width=1503&height=845");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display), sans-serif;
+  letter-spacing: -0.04em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(13, 148, 136, 0.2);
+}
+
+.surface-card {
+  background: var(--surface);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow-soft);
+}
+
+.grid-overlay {
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-position: center;
+  background-size: 48px 48px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}

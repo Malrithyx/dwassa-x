@@ -1,0 +1,69 @@
+
+> skoody-portal@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.15
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.7:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 2.5s
+ ○ Compiling / ...
+ ✓ Compiled / in 6.4s (720 modules)
+ GET / 200 in 6945ms
+ GET / 200 in 97ms
+ ✓ Compiled in 1290ms (702 modules)
+ GET / 200 in 302ms
+ GET / 200 in 389ms
+ GET / 200 in 82ms
+ GET / 200 in 29ms
+ GET / 200 in 34ms
+ GET / 200 in 35ms
+ GET / 200 in 162ms
+ ✓ Compiled in 482ms (248 modules)
+ ✓ Compiled in 563ms (248 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 6.6s (1034 modules)
+ GET / 500 in 8036ms
+ GET / 200 in 310ms
+ GET / 200 in 88ms
+ GET / 200 in 71ms
+ GET / 200 in 385ms
+ ✓ Compiled in 1207ms (952 modules)
+ GET / 200 in 470ms
+ GET / 200 in 498ms
+ GET / 200 in 187ms
+ GET / 200 in 171ms
+ GET / 200 in 223ms
+ GET / 200 in 141ms
+ GET / 200 in 105ms
+ GET / 200 in 162ms
+ ✓ Compiled in 264ms (952 modules)
+ GET / 200 in 179ms
+ GET / 200 in 258ms
+ ✓ Compiled in 233ms (952 modules)
+ GET / 200 in 365ms
+ ✓ Compiled in 271ms (952 modules)
+ GET / 200 in 138ms
+ GET / 200 in 209ms
+ ○ Compiling /register ...
+ ✓ Compiled /register in 819ms (964 modules)
+ GET /register 200 in 1085ms
+ GET /register 200 in 49ms
+ ✓ Compiled in 440ms (964 modules)
+ GET / 200 in 263ms
+ ✓ Compiled in 435ms (956 modules)
+ GET / 200 in 236ms
+ ✓ Compiled in 510ms (956 modules)
+ GET / 200 in 264ms
+ ✓ Compiled in 482ms (956 modules)
+ GET / 200 in 149ms
+ ✓ Compiled in 262ms (956 modules)
+ GET / 200 in 134ms
+ ✓ Compiled in 341ms (956 modules)
+ GET / 200 in 141ms
+ ✓ Compiled in 331ms (956 modules)
+ GET / 200 in 206ms
+ ✓ Compiled in 278ms (955 modules)
+ GET / 200 in 172ms
